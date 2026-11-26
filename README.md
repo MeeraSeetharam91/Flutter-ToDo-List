@@ -27,3 +27,4 @@ Centralized AppTheme using ColorScheme.fromSeed
 Abstract TodoRepository and CategoryRepository interfaces — swappable to Drift/Hive without touching UI or domain logic
 Immutable models with copyWith(), toJson(), fromJson()
 23 unit tests covering model serialization, roundtrips, filtering, and defaults
+
